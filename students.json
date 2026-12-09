@@ -1,32 +1,26 @@
 [
     {
-        "id": 101,
-        "name": "Aarav Sharma",
-        "grade": "A",
-        "age": 20
+        "name": "Aarya Salvi",
+        "marks": [
+            68.0,
+            96.0,
+            49.0
+        ]
     },
     {
-        "id": 102,
-        "name": "Priya Patel",
-        "grade": "B+",
-        "age": 21
+        "name": "Aryan Bane",
+        "marks": [
+            99.0,
+            57.0,
+            87.0
+        ]
     },
     {
-        "id": 103,
-        "name": "Rohan Verma",
-        "grade": "A-",
-        "age": 19
-    },
-    {
-        "id": 104,
-        "name": "Ananya Iyer",
-        "grade": "A+",
-        "age": 20
-    },
-    {
-        "id": 105,
-        "name": "Vikram Singh",
-        "grade": "B",
-        "age": 22
+        "name": "Yug Sheladia",
+        "marks": [
+            49.0,
+            70.0,
+            58.0
+        ]
     }
 ]
