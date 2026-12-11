@@ -45,3 +45,6 @@ marks2 = np.array([
   [90, 95, 89]
 ])
 print(marks2)
+print("Shape:", marks2.shape)
+print("Rows:", marks2.shape[0])
+print("Columns:", marks2.shape[1])
