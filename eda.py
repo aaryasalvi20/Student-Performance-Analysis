@@ -39,3 +39,18 @@ topper = df.loc[df["Total"].idxmax()]
 print("Topper:", topper["Name"])
 print("Total marks:", topper["Total"], "\n")
 
+marks = pd.Series([70, 75, 78, 80, 82, 85, 88, 95, 200])
+
+Q1 = marks.quantile(0.25)
+Q3 = marks.quantile(0.75)
+
+IQR = Q3 - Q1
+
+lower = Q1 - 1.5 * IQR
+upper = Q3 + 1.5 * IQR
+
+outliers = marks[(marks < lower) | (marks > upper)]
+
+print("Lower boundary:", lower)
+print("Upper boundary:", upper)
+print("Outliers:", outliers)
